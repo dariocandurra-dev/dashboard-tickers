@@ -9,5 +9,5 @@ roa,102,103,0.99
 deuda_patrimonio,101,103,0.981
 free_cash_flow,103,103,1.0
 market_cap,101,103,0.981
-pe_trailing,98,103,0.951
+pe_trailing,99,103,0.961
 ev_ebitda,91,103,0.883
